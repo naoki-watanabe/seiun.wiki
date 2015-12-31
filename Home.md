@@ -10,6 +10,8 @@
 
 This gem "seiun" is **33 times** as fast as "salesforce_bulk_api" gem that is popular to use Salesforce Bulk API.
 
+About system time, this gem more than 300 times as fast as "salesforce_bulk_api" gem.
+
 ```
                                 user     system      total        real
 seiun#0
@@ -104,13 +106,13 @@ This gem dependent on [databasedotcom](https://github.com/heroku/databasedotcom)
 ```ruby
 databasedotcom = Databasedotcom::Client.new(client_id: "customer_key", client_secret: "consumer_secret")
 databasedotcom.authenticate(:username => "username", :password => "password_woth_security_token")
-@client = Seiun::Client.new(databasedotcom: databasedotcom)
+@seiun = Seiun::Client.new(databasedotcom: databasedotcom)
 
 # example: insert
-@client.insert("TableName", records)
+@seiun.insert("TableName", records)
 
 # example: query
-@client.query("TableName", "SELECT Id, Name FROM Account ORDER BY Id LIMIT 10000")
+@seiun.query("TableName", "SELECT Id, Name FROM Account ORDER BY Id LIMIT 10000")
 #=> [{ "Id" => "00528000001lckgAAA", "Name" => "Salesforce.com, Inc." }, { "Id" => "75028000000oEcVAAU", "Name" => "GitHub, Inc." }]
 
 ```
