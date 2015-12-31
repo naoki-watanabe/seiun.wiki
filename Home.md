@@ -10,7 +10,7 @@
 
 This gem "seiun" is **33 times** as fast as "salesforce_bulk_api" gem that is popular to use Salesforce Bulk API.
 
-About system time, this gem more than 300 times as fast as "salesforce_bulk_api" gem.
+About system time, this gem more than 1,000 times as fast as "salesforce_bulk_api" gem.
 
 ```
                                 user     system      total        real
